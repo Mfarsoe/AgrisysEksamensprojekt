@@ -1,0 +1,192 @@
+/* Tema JavaFX */
+
+.root {
+    /* Mine farvevariabler: */
+	-fx-hovedbg-background: #1A1A1A;
+	-fx-hovedtxt-text: #d1d1d1;
+	-fx-alttext-text: #1a1a1a;
+	-fx-alternativtxt-text: #678AE6;
+	-fx-alternativbg-background: #678AE6;
+	-fx-border-border: #0B38AF;
+	-fx-andenalternativbg-background: #262626;
+	-fx-textfelt-background: #333333;
+
+    -fx-background-color: -fx-hovedbg-background;
+    -fx-text-fill: -fx-hovedtxt-text;
+    -fx-font-size: 18px;
+	-fx-font-family: 'Courier New';
+}
+
+.chart-bar {
+    -fx-bar-fill: #eb3434;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-background-color: -fx-andenalternativbg-background
+}
+
+.thumb {
+    -fx-background-color: -fx-border-border
+}
+
+
+.label {
+    -fx-text-fill: -fx-alternativtxt-text;
+}
+
+.split-pane *.split-pane-divider {
+    -fx-background-color: -fx-border-border;
+}
+
+.button {
+    -fx-background-color: -fx-andenalternativbg-background;
+    -fx-text-fill: -fx-alternativtxt-text;
+    -fx-border-color: -fx-border-border;
+    -fx-border-radius: 5px;
+    -fx-padding: 5px 10px;
+}
+
+.button:hover {
+    -fx-background-color: -fx-alternativbg-background;
+    -fx-text-fill: -fx-hovedbg-background;
+}
+
+.button:disabled {
+    -fx-background-color: -fx-border-border;
+    -fx-text-fill: -fx-hovedtxt-text;
+}
+
+.text-area {
+    -fx-background-color: -fx-textfelt-background;
+    -fx-text-fill: -fx-hovedtxt-text;
+    -fx-border-color: -fx-border-border;
+}
+
+.text-area .content {
+    -fx-background-color: -fx-textfelt-background;
+}
+
+.tab-pane {
+    -fx-background-color: -fx-hovedbg-background;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: -fx-andenalternativbg-background;
+}
+
+.tab-pane .tab {
+    -fx-background-color: -fx-hovedbg-background;
+    -fx-text-fill: -fx-hovedtxt-text;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: -fx-alternativbg-background;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: -fx-hovedbg-background;
+}
+
+.tab-label {
+    -fx-text-fill: -fx-hovedtxt-text;
+}
+
+.combo-box {
+    -fx-background-color: -fx-andenalternativbg-background;
+    -fx-text-fill: -fx-hovedtxt-text;
+    -fx-border-color: -fx-border-border;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: -fx-andenalternativbg-background;
+    -fx-text-fill: -fx-hovedtxt-text;
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: -fx-alternativbg-background;
+    -fx-text-fill: -fx-alttext-text;
+}
+
+
+.grid-pane {
+    -fx-background-color: -fx-hovedbg-background;
+}
+
+.check-box {
+    -fx-background-color: -fx-andenalternativbg-background;
+    -fx-text-fill: -fx-hovedtxt-text;
+}
+
+.check-box .box {
+    -fx-background-color: -fx-andenalternativbg-background; /* Mørk baggrund */
+    -fx-border-color: -fx-border-border; /* green kant */
+    -fx-border-radius: 3px;
+    -fx-padding: 3px;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: -fx-alternativbg-background
+}
+
+
+/* scroll-bar */
+.text-area .scroll-bar:vertical {
+    -fx-background-color: -fx-hovedbg-background; /* Baggrundsfarve */
+}
+
+/* Ændrer farven på selve scrolleren (thumb) */
+.text-area .scroll-bar:vertical .thumb {
+    -fx-background-color: -fx-alternativbg-background; /* Farve på scroll thumb */
+}
+
+/* Når scrolleren er hovered */
+.text-area .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: -fx-alternativbg-background;
+}
+
+/* Når scrolleren bliver klikket */
+.text-area .scroll-bar:vertical .thumb:pressed {
+    -fx-background-color: -fx-alternativbg-background;
+}
+
+/* Ændrer farven på scrollbar track */
+.text-area .scroll-bar:vertical .track {
+    -fx-background-color: -fx-andenalternativbg-background;
+}
+
+/* Når musen er over pilene */
+.text-area .scroll-bar:vertical .increment-button:hover,
+.text-area .scroll-bar:vertical .decrement-button:hover {
+    -fx-background-color: -fx-alternativbg-background; /* Hover farve */
+}
+
+.text-field {
+    -fx-background-color: -fx-textfelt-background;
+    -fx-text-fill: -fx-hovedtxt-text;
+    -fx-border-color: -fx-border-border;
+}
+
+.separator {
+    -fx-background-color: -fx-alternativbg-background;
+}
+
+.chart-pie-label {
+    -fx-fill: -fx-hovedtxt-text;
+}
+
+.chart-plot-background {
+    -fx-background-color: -fx-alternativbg-background;
+}
+
+.chart-legend {
+    -fx-background-color:  -fx-andenalternativbg-background;
+    -fx-text-fill: -fx-hovedtxt-text;
+}
